@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="0" skipped="0" tests="12" time="4.372" timestamp="2026-11-28T19:17:32.121858-03:00">
+    <testcase classname="tests.test_app" name="test_health_loads_model" time="0.297" />
+    <testcase classname="tests.test_app" name="test_predict_requires_api_key[missing]" time="0.006" />
+    <testcase classname="tests.test_app" name="test_predict_requires_api_key[wrong]" time="0.006" />
+    <testcase classname="tests.test_app" name="test_predict_returns_model_output" time="0.162" />
+    <testcase classname="tests.test_app" name="test_predict_rejects_invalid_feature_contract[features]" time="0.006" />
+    <testcase classname="tests.test_app" name="test_predict_rejects_invalid_feature_contract[units]" time="0.005" />
+    <testcase classname="tests.test_app" name="test_predict_validates_latitude_boundaries[-1.7-200]" time="0.026" />
+    <testcase classname="tests.test_app" name="test_predict_validates_latitude_boundaries[-1.0-200]" time="0.025" />
+    <testcase classname="tests.test_app" name="test_predict_validates_latitude_boundaries[-1.71-422]" time="0.007" />
+    <testcase classname="tests.test_app" name="test_predict_validates_latitude_boundaries[-0.99-422]" time="0.005" />
+    <testcase classname="tests.test_app" name="test_predict_requires_an_exact_hour_with_timezone[2026-01-01T12:00:00]" time="0.006" />
+    <testcase classname="tests.test_app" name="test_predict_requires_an_exact_hour_with_timezone[2026-01-01T12:30:00+00:00]" time="0.008" />
+  </testsuite>
+</testsuites>

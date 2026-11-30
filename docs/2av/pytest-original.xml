@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="33.027" timestamp="2026-11-28T19:00:31.325455-03:00">
+    <testcase classname="tests.test_app" name="test_health_loads_model" time="1.887" />
+    <testcase classname="tests.test_app" name="test_predict_requires_api_key" time="0.623" />
+    <testcase classname="tests.test_app" name="test_predict_returns_model_output" time="0.677">
+      <failure message="assert 422 == 200&#10; +  where 422 = &lt;Response [422 Unprocessable Entity]&gt;.status_code" />
+    </testcase>
+  </testsuite>
+</testsuites>

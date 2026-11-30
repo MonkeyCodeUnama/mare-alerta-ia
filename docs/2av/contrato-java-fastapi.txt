@@ -1,0 +1,4 @@
+Execução: 2026-11-28T22:18:46.0260318+00:00
+IA-07 Java ? FastAPI: modelo=rain-sgd-1fcf160ea59b-epoch-100 probabilidade=0.6194276545472106 decis�o=true fim=2025-12-31T23:00:00Z
+IA-07 Java ? FastAPI sem chave: HTTP 401
+Exit code: 0
